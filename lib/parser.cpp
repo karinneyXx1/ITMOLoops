@@ -1,8 +1,14 @@
 #include "parser.h"
+#include "model.h"
 #include <algorithm>
 #include <cctype>
+#include <cstddef>
+#include <exception>
 #include <filesystem>
 #include <fstream>
+#include <string>
+#include <utility>
+#include <vector>
 
 namespace itmoloops::parser {
 

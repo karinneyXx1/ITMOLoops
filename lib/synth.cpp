@@ -2,9 +2,13 @@
 #include "pitch.h"
 #include <algorithm>
 #include <cmath>
+#include <cstdint>
 #include <cstring>
 #include <fstream>
+#include <memory>
 #include <stdexcept>
+#include <string>
+#include <vector>
 
 namespace itmoloops::synth {
 
