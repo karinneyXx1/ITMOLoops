@@ -1,14 +1,12 @@
 cmake_minimum_required(VERSION 3.24)
-
-project(
-    itmoloops
-    VERSION 1.0
-    DESCRIPTION "C++ Year 2025 labwork5"
-    LANGUAGES CXX
-)
+project(itmoloops LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
-
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 add_subdirectory(lib)
 add_subdirectory(bin)
+
+enable_testing()
+add_subdirectory(tests)
+

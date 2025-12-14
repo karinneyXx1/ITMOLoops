@@ -1,9 +1,11 @@
 build/
+lib_old/
 .cache
 Testing/
 CMakeFiles/
 _deps/
 CMakeCache.txt
+out/
 
 CMakeLists.txt.user
 CMakeCache.txt
@@ -17,3 +19,10 @@ compile_commands.json
 CTestTestfile.cmake
 _deps
 CMakeUserPresets.json
+
+.github/workflows
+.vscode
+.clang-tidy
+.clangd
+structure.txt
+*.sh
