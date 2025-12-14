@@ -1,3 +1,4 @@
+#include "model.h"
 #include "parser.h"
 #include <cstddef>
 #include <cstdlib>

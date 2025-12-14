@@ -1,6 +1,7 @@
 #include "model.h"
 #include "parser.h"
 #include "render.h"
+#include <exception>
 #include <iostream>
 #include <string>
 #include <vector>

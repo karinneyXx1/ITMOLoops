@@ -1,4 +1,5 @@
 #include "render.h"
+#include "effects.h"
 #include "model.h"
 #include "pitch.h"
 #include "synth.h"
@@ -11,6 +12,7 @@
 #include <memory>
 #include <stdexcept>
 #include <string>
+#include <utility>
 #include <vector>
 
 namespace itmoloops::render {
