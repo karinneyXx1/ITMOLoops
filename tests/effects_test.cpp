@@ -1,5 +1,7 @@
 #include "effects.h"
+#include <cmath>
 #include <gtest/gtest.h>
+#include <vector>
 
 using namespace itmoloops::effects;
 

@@ -1,10 +1,12 @@
 #include "synth.h"
+#include "model.h"
 #include "pitch.h"
 #include <algorithm>
 #include <cmath>
 #include <cstdint>
 #include <cstring>
 #include <fstream>
+#include <ios>
 #include <memory>
 #include <stdexcept>
 #include <string>

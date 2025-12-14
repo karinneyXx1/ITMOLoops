@@ -1,6 +1,9 @@
+#include "model.h"
 #include "parser.h"
 #include "render.h"
 #include <iostream>
+#include <string>
+#include <vector>
 
 using namespace itmoloops;
 

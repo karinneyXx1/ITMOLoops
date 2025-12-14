@@ -1,7 +1,11 @@
 #include "parser.h"
+#include <cstddef>
+#include <cstdlib>
 #include <filesystem>
 #include <fstream>
 #include <gtest/gtest.h>
+#include <stdexcept>
+#include <string>
 
 namespace fs = std::filesystem;
 
